@@ -1,0 +1,73 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 3 - Cadian Recruitment Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a2e0e6c6f5.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="index.html#news">News</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+  </header>
+
+  <section id="project-detail">
+    <h2>Project 3: Cadian Recruitment Website</h2>
+    <p>This project is a recruitment website created in Visual Studio Code using HTML and CSS.</p>
+
+    <p>Key Features:</p>
+    <ul>
+      <li>Advertisements</li>
+      <li>Recruitment Listings</li>
+      <li>Meme</li>
+    </ul>
+
+    
+    <div class="project-showcase" style="text-align: center; margin-top: 20px;">
+      <h3>Project Preview</h3>
+      <img 
+        src="4545dfec-459d-4795-83cb-899378f557c2.jpg" 
+        alt="Cadian Recruitment Website Preview" 
+        style="width: 90%; max-width: 700px; height: auto; border-radius: 10px; margin: 10px 0; box-shadow: 0 4px 10px rgba(0,0,0,0.15); transition: transform 0.3s ease;"
+        onmouseover="this.style.transform='scale(1.03)'" 
+        onmouseout="this.style.transform='scale(1)'"
+      >
+    </div>
+
+    <a href="projects.html" class="back-btn">← Back to Projects</a>
+  </section>
+
+  <footer><p>© 2025 My Portfolio. All rights reserved.</p></footer>
+
+  <script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    const body = document.body;
+    const icon = toggleBtn.querySelector('i');
+
+    if (localStorage.getItem('theme') === 'dark') {
+      body.classList.add('dark-mode');
+      icon.classList.replace('fa-moon', 'fa-sun');
+    }
+
+    toggleBtn.addEventListener('click', () => {
+      body.classList.toggle('dark-mode');
+      if (body.classList.contains('dark-mode')) {
+        icon.classList.replace('fa-moon', 'fa-sun');
+        localStorage.setItem('theme', 'dark');
+      } else {
+        icon.classList.replace('fa-sun', 'fa-moon');
+        localStorage.setItem('theme', 'light');
+      }
+    });
+  </script>
+</body>
+</html>
